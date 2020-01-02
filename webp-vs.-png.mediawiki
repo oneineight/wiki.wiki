@@ -13,3 +13,6 @@ Note: I only consider '''lossless''' image compression here, best used for simpl
 ==Browser Support==
 
 ==See Also==
+
+* Google's [https://developers.google.com/speed/webp webp] pages.
+* Google's [https://developers.google.com/speed/webp/docs/using  webp software documentation].
