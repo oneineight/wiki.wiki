@@ -1,0 +1,15 @@
+=webp vs. PNG=
+
+TL;DR Lossless webp images are smaller than (even crushed) PNG images. Use cwebp -lossless.
+
+I have long used [https://en.wikipedia.org/wiki/Pngcrush pngcrush ] to further compress PNG images before storing them or serving them on a web server. I have now realised that lossless webp files are even smaller.
+
+Note: I only consider '''lossless''' image compression here, best used for simple graphics like logos, diagrams, graphs etc. 
+
+==Examples==
+
+==Creation==
+
+==Browser Support==
+
+==See Also==
